@@ -44,8 +44,8 @@
 
 <!-- ===== CompStat =====
      Fichiers dans le dossier TD_COMPSTATS/ du repo.
-     Un lien avec la classe « pending » est grisé, et s'active tout seul dès que le PDF
-     du même nom est déposé dans TD_COMPSTATS/. Rien à changer dans cette page.
+     Pour annoncer un PDF pas encore en ligne, ajoute la classe « pending » à son lien : il est grisé,
+     puis s'active tout seul dès que le PDF du même nom est déposé dans TD_COMPSTATS/.
      Ne jamais mettre en ligne : QuizN_teacher, td*_ref.py, td2_outils.py, Deroule_TD*, notebooks de démo. -->
 <section class="card" id="compstat">
   <div class="course-head">
@@ -61,17 +61,18 @@
         <h3>Estimators, simulation, stochastic gradient descent</h3>
         <div class="btns">
           <a class="btn main" href="TD_COMPSTATS/TP-1.pdf">Subject</a>
+          <a class="btn" href="TD_COMPSTATS/Notes_TP1.pdf">Correction notes</a>
           <a class="btn" href="TD_COMPSTATS/Quiz1_A.pdf">Quiz A</a>
           <a class="btn" href="TD_COMPSTATS/Quiz1_B.pdf">Quiz B</a>
           <a class="btn" href="TD_COMPSTATS/Quiz1_solutions.pdf">Quiz solutions</a>
-          <a class="btn pending" href="TD_COMPSTATS/Notes_TP1.pdf">Correction notes</a>
         </div>
-        <p class="res">
-          <a class="pending" href="TD_COMPSTATS/TP-1_recap.pdf">Recap of lectures 1–3</a>
-          <a class="pending" href="TD_COMPSTATS/TP-1_FAQ.pdf">FAQ</a>
-          <a href="https://archive.ics.uci.edu/dataset/45/heart+disease">Heart Disease data (UCI)</a>
-          <a href="https://arxiv.org/abs/1606.04838">Bottou, Curtis &amp; Nocedal (2018)</a>
-        </p>
+        <ul class="res">
+          <li><b>Ex. 1</b><a href="https://arxiv.org/abs/2101.08162">Clark, Gonye &amp; Miller, Lessons from the German Tank Problem</a>: the discrete version of the exercise, and its history.</li>
+          <li><b>Ex. 2</b><a href="https://luc.devroye.org/Devroye-Chapter-4-Nonuniform-Random-VariateGeneration_2006_Handbooks-in-Operations-Research.pdf">Devroye, Nonuniform Random Variate Generation (2006)</a>: inversion, rejection and polar methods in one chapter.</li>
+          <li><b>Ex. 3</b><a href="https://leon.bottou.org/papers/bottou-tricks-2012">Bottou, Stochastic Gradient Descent Tricks (2012)</a>: practical advice on step sizes and debugging, with Adaline as an example.</li>
+          <li><b>Ex. 3</b><a href="https://arxiv.org/abs/1606.04838">Bottou, Curtis &amp; Nocedal, Optimization Methods for Large-Scale Machine Learning (2018)</a>: the convergence theory.</li>
+          <li><b>Data</b><a href="https://archive.ics.uci.edu/dataset/45/heart+disease">Heart Disease (UCI)</a></li>
+        </ul>
       </div>
     </div>
   <div class="session row" id="tp-2" data-name="TP 2">
@@ -80,16 +81,18 @@
         <h3>EM algorithm, importance sampling</h3>
         <div class="btns">
           <a class="btn main" href="TD_COMPSTATS/TP-2.pdf">Subject</a>
-          <a class="btn pending" href="TD_COMPSTATS/Quiz2_A.pdf">Quiz A</a>
-          <a class="btn pending" href="TD_COMPSTATS/Quiz2_B.pdf">Quiz B</a>
-          <a class="btn pending" href="TD_COMPSTATS/Quiz2_solutions.pdf">Quiz solutions</a>
-          <a class="btn pending" href="TD_COMPSTATS/Notes_TP2.pdf">Correction notes</a>
+          <a class="btn" href="TD_COMPSTATS/Notes_TP2.pdf">Correction notes</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz2_A.pdf">Quiz A</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz2_B.pdf">Quiz B</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz2_solutions.pdf">Quiz solutions</a>
         </div>
-        <p class="res">
-          <a class="pending" href="TD_COMPSTATS/TP-2_course_sheet.pdf">Course sheet</a>
-          <a href="TD_COMPSTATS/birth_death_tp2_2025.csv">Data: birth_death.csv</a>
-          <a href="https://population.un.org/wpp/">UN World Population Prospects</a>
-        </p>
+        <ul class="res">
+          <li><b>Ex. 2</b><a href="https://course.khoury.northeastern.edu/cs6220f16/sec3/assets/pdf/cs229-notes8.pdf">Ng, The EM algorithm (CS229 lecture notes)</a>: why the likelihood never decreases, then the Gaussian mixture.</li>
+          <li><b>Ex. 3</b><a href="https://arxiv.org/abs/2405.16359">Sanz-Alonso &amp; Al-Ghattas, A First Course in Monte Carlo Methods (2024)</a>: chapter 3 for importance sampling, chapter 10 for EM.</li>
+          <li><b>Ex. 3.A</b><a href="https://arxiv.org/abs/1511.01437">Chatterjee &amp; Diaconis, The sample size required in importance sampling (2018)</a>: how many samples you need when q is far from p.</li>
+          <li><b>Ex. 3.B</b><a href="https://arxiv.org/abs/0710.4242">Cappé et al., Adaptive importance sampling in general mixture classes (2008)</a>: the algorithm of the exercise.</li>
+          <li><b>Data</b><a href="TD_COMPSTATS/birth_death_tp2_2025.csv">birth_death.csv</a>, or recent figures from the <a href="https://population.un.org/wpp/">UN World Population Prospects</a></li>
+        </ul>
       </div>
     </div>
   <div class="session row" id="tp-3" data-name="TP 3">
@@ -98,17 +101,22 @@
         <h3>Metropolis–Hastings and Gibbs samplers, SAEM</h3>
         <div class="btns">
           <a class="btn main" href="TD_COMPSTATS/TP-3.pdf">Subject</a>
-          <a class="btn pending" href="TD_COMPSTATS/Quiz3_A.pdf">Quiz A</a>
-          <a class="btn pending" href="TD_COMPSTATS/Quiz3_B.pdf">Quiz B</a>
-          <a class="btn pending" href="TD_COMPSTATS/Quiz3_solutions.pdf">Quiz solutions</a>
-          <a class="btn pending" href="TD_COMPSTATS/Notes_TP3.pdf">Correction notes</a>
+          <a class="btn" href="TD_COMPSTATS/Notes_TP3.pdf">Correction notes</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz3_A.pdf">Quiz A</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz3_B.pdf">Quiz B</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz3_solutions.pdf">Quiz solutions</a>
         </div>
-        <p class="res">
-          <a href="https://proceedings.neurips.cc/paper/2015/hash/186a157b2992e7daed3677ce8e9fe40f-Abstract.html">Schiratti et al. (NeurIPS 2015)</a>
-        </p>
+        <ul class="res">
+          <li><b>MCMC</b><a href="https://arxiv.org/abs/1504.01896">Robert, The Metropolis–Hastings algorithm (2015)</a>: a short introduction with R code.</li>
+          <li><b>MCMC</b><a href="https://chi-feng.github.io/mcmc-demo">Feng, MCMC Interactive Gallery</a>: watch the samplers run on a banana-shaped target and change the step size.</li>
+          <li><b>Ex. 1</b><a href="https://www.numdam.org/item/PS_2004__8__115_0">Kuhn &amp; Lavielle, Coupling a stochastic approximation version of EM with an MCMC procedure (2004)</a>: the MCMC-SAEM algorithm.</li>
+          <li><b>Ex. 1</b><a href="https://proceedings.neurips.cc/paper/2015/hash/186a157b2992e7daed3677ce8e9fe40f-Abstract.html">Schiratti et al., Learning spatiotemporal trajectories from manifold-valued longitudinal data (2015)</a>: the full model behind the exercise.</li>
+          <li><b>Ex. 2</b><a href="https://math.umd.edu/~slud/s705/CasellaGeorgeAMSTAT1992.pdf">Casella &amp; George, Explaining the Gibbs Sampler (1992)</a>: the two-variable case, step by step.</li>
+          <li><b>Ex. 3</b><a href="https://arxiv.org/abs/1008.5227">Dutta, Multiplicative random walk Metropolis–Hastings on the real line (2012)</a>: the source of the exercise.</li>
+        </ul>
       </div>
     </div>
-  <p class="note">Each 15-minute quiz covers one TP and takes place at the start of the next session. Notebooks are sent to compstatsmva [at] gmail.com. Greyed items are not posted yet.</p>
+  <p class="note">Each 15-minute quiz covers one TP and takes place at the start of the next session. Notebooks are sent to compstatsmva [at] gmail.com.</p>
 </section>
 
 <section class="card" id="other">
