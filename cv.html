@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV | Hugo Malafosse</title>
+<meta name="description" content="Curriculum vitae of Hugo Malafosse.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(() => {
+  let t; try { t = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();
+</script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="./"><b>Hugo</b> Malafosse</a>
+    <nav class="tabs" id="tabs" aria-label="Pages">
+      <a href="./">About</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html" aria-current="page">CV</a>
+      <a href="teaching.html">Teaching</a>
+    </nav>
+    <div class="tools">
+      <button id="search-open" aria-label="Search"><kbd>Ctrl K</kbd><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg></button>
+      <button id="theme" aria-label="Switch between light and dark"><svg class="i moon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z"/></svg><svg class="i sun" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path fill="currentColor" d="M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z"/></svg></button>
+      <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="tabs"><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></svg></button>
+    </div>
+  </div>
+  <div id="progress"></div>
+</header>
+
+<main class="container" id="main">
+<div class="with-toc">
+<nav class="toc" aria-label="Sections of the CV">
+  <a href="#experience">Experience</a>
+  <a href="#education">Education</a>
+  <a href="#publications">Publications and talks</a>
+  <a href="#teaching">Teaching</a>
+  <a href="#skills">Skills</a>
+</nav>
+<div>
+  <div class="title-row">
+    <div><h1>CV</h1><p class="sub">Short version. The full CV is available as a PDF.</p></div>
+    <a href="DOCS/CV.pdf" aria-label="CV (PDF)" title="CV (PDF)"><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path fill="currentColor" d="M96 0C60.7 0 32 28.7 32 64l0 384c0 35.3 28.7 64 64 64l80 0 0-112c0-35.3 28.7-64 64-64l176 0 0-165.5c0-17-6.7-33.3-18.7-45.3L290.7 18.7C278.7 6.7 262.5 0 245.5 0L96 0zM357.5 176L264 176c-13.3 0-24-10.7-24-24L240 58.5 357.5 176zM240 380c-11 0-20 9-20 20l0 128c0 11 9 20 20 20s20-9 20-20l0-28 12 0c33.1 0 60-26.9 60-60s-26.9-60-60-60l-32 0zm32 80l-12 0 0-40 12 0c11 0 20 9 20 20s-9 20-20 20zm96-80c-11 0-20 9-20 20l0 128c0 11 9 20 20 20l32 0c28.7 0 52-23.3 52-52l0-64c0-28.7-23.3-52-52-52l-32 0zm20 128l0-88 12 0c6.6 0 12 5.4 12 12l0 64c0 6.6-5.4 12-12 12l-12 0zm88-108l0 128c0 11 9 20 20 20s20-9 20-20l0-44 28 0c11 0 20-9 20-20s-9-20-20-20l-28 0 0-24 28 0c11 0 20-9 20-20s-9-20-20-20l-48 0c-11 0-20 9-20 20z"/></svg></a>
+  </div>
+  <section class="card" id="experience">
+    <h2>Experience</h2>
+    <div class="row">
+      <div class="when">Oct 2025 – now<span>Paris, France</span></div>
+      <div>
+        <h3>PhD student</h3>
+        <p class="org"><a href="https://team.inria.fr/heka/">HeKA</a>, Inria, Inserm, Université Paris Cité</p>
+        <ul><li>Methods to generate virtual patients and emulate clinical trials from the SNDS, within the <a href="https://invents-he.eu/">INVENTS</a> Horizon Europe project.</li><li>Supervised by <a href="https://www.linkedin.com/in/anne-sophie-jannot-a2286ba1/">Anne-Sophie Jannot</a> and <a href="https://www.jeanfeydy.com/">Jean Feydy</a>.</li></ul>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Dec 2024 – Jul 2025<span>Antibes, France</span></div>
+      <div>
+        <h3>Mathematics teacher</h3>
+        <p class="org">Lycée J. Audiberti, full-time</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">May – Nov 2024<span>London, UK</span></div>
+      <div>
+        <h3>Quantitative researcher intern</h3>
+        <p class="org">Qube Research and Technologies</p>
+        <ul><li>Bayesian optimisation model for portfolio allocation on U.S. equity.</li></ul>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Mar – Sep 2023<span>Paris, France</span></div>
+      <div>
+        <h3>Data scientist intern</h3>
+        <p class="org">Owkin</p>
+        <ul><li>Representation learning on multi-omics data: benchmark of methods and implementation of recent research articles.</li><li>Regularisation and stability methods to identify gene targets for drug development.</li></ul>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Jun – Sep 2022<span>Bangalore, India</span></div>
+      <div>
+        <h3>Software engineer intern</h3>
+        <p class="org">Infosys, EdgeVerve</p>
+        <ul><li>Document processing and natural language processing algorithms.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="education">
+    <h2>Education</h2>
+    <div class="row">
+      <div class="when">2025 – 2028<span>Paris, France</span></div>
+      <div>
+        <h3>PhD</h3>
+        <p class="org">HeKA, Université Paris Cité</p>
+        <ul><li><i lang="fr">Mise au point de méthodes pour générer des patients virtuels pour simuler des essais cliniques à partir du SNDS</i></li></ul>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">2023 – 2024<span>Orsay, France</span></div>
+      <div>
+        <h3>M2 in Mathematics, Mathematics of Randomness</h3>
+        <p class="org">Université Paris-Saclay, Institut de mathématiques d’Orsay</p>
+        <ul><li>Statistics and machine learning track.</li></ul>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">2020 – 2024<span>Palaiseau, France</span></div>
+      <div>
+        <h3>Engineering degree, Applied Mathematics</h3>
+        <p class="org">École Polytechnique</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">2018 – 2020<span>Paris, France</span></div>
+      <div>
+        <h3>Preparatory classes</h3>
+        <p class="org">Lycée Janson-de-Sailly</p>
+        <ul><li>Ranked 11th in the national entrance examination to École Polytechnique.</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="publications">
+    <h2>Publications and talks</h2>
+    <div class="row">
+      <div class="when">Oct 2026<span>Preprint</span></div>
+      <div>
+        <h3>Drug Renewal Patterns for Treatment Trajectory Reconstruction in Claims Data</h3>
+        <p class="org">H. Malafosse, J. Feydy and A.-S. Jannot (<a href="DOCS/RESEARCH/article_mie2027.pdf">PDF</a>)</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Sep 2026<span>Freiburg, Germany</span></div>
+      <div>
+        <h3>Balancing Care Trajectories for Target Trial Emulation on Claims Data</h3>
+        <p class="org">Talk at ISCB 2026 (<a href="DOCS/RESEARCH/ISCB_MALAFOSSE.pdf">slides</a>)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="teaching">
+    <h2>Teaching</h2>
+    <div class="row">
+      <div class="when">2026 – 2027<span>ENS Paris-Saclay</span></div>
+      <div>
+        <h3>Computational Statistics</h3>
+        <p class="org">Lab sessions, Master MVA (<a href="teaching.html#compstat">material</a>)</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">2025 – 2026<span>Paris, France</span></div>
+      <div>
+        <h3>Biostatistics for medical students</h3>
+        <p class="org">Tutorials, lab sessions and research projects, Université Paris Cité</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">since 2025<span>France</span></div>
+      <div>
+        <h3>Oral examinations in mathematics</h3>
+        <p class="org">Classes préparatoires MPSI, PCSI, MP and ECG</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" id="skills">
+    <h2>Skills</h2>
+    <div class="row"><div class="when">Programming</div><div>Python (PyTorch, NumPy, pandas, scikit-learn), R, SQL, Java</div></div>
+    <div class="row"><div class="when">Languages</div><div>French (native), English (fluent), German (very good command), Chinese (working knowledge)</div></div>
+  </section>
+</div>
+</div>
+</main>
+
+<footer><div class="container">© 2026 Hugo Malafosse. Hosted by GitHub Pages. Last updated December 2026.</div></footer>
+
+<button id="top" aria-label="Back to top"><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path fill="currentColor" d="M214.6 9.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 109.3 160 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-370.7 105.4 105.4c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></svg></button>
+<dialog id="search" aria-label="Search">
+  <input type="text" placeholder="Search the site" aria-label="Search the site">
+  <div id="results"></div>
+</dialog>
+</body>
+</html>

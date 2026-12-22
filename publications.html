@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications | Hugo Malafosse</title>
+<meta name="description" content="Publications and talks of Hugo Malafosse.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(() => {
+  let t; try { t = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();
+</script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="./"><b>Hugo</b> Malafosse</a>
+    <nav class="tabs" id="tabs" aria-label="Pages">
+      <a href="./">About</a>
+      <a href="publications.html" aria-current="page">Publications</a>
+      <a href="cv.html">CV</a>
+      <a href="teaching.html">Teaching</a>
+    </nav>
+    <div class="tools">
+      <button id="search-open" aria-label="Search"><kbd>Ctrl K</kbd><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg></button>
+      <button id="theme" aria-label="Switch between light and dark"><svg class="i moon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z"/></svg><svg class="i sun" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path fill="currentColor" d="M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z"/></svg></button>
+      <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="tabs"><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></svg></button>
+    </div>
+  </div>
+  <div id="progress"></div>
+</header>
+
+<main class="container" id="main">
+<h1>Publications</h1>
+<p class="sub">Papers and preprints, then talks, most recent first.</p>
+
+<!-- Nouvelle publi : copie un bloc <article class="pub">…</article> et change les trois identifiants
+     (id de l'article, abs-…, bib-…). Nouvelle année : ajoute une ligne <p class="year">2027</p> au-dessus. -->
+<section id="publications">
+<p class="year">2026</p>
+<article class="pub" id="drug-renewal">
+  <span class="badge">Preprint</span>
+  <div>
+    <h3>Drug Renewal Patterns for Treatment Trajectory Reconstruction in Claims Data: A Mixed Hidden Markov Model Applied to Giant Cell Arteritis</h3>
+    <p><span class="me">Hugo Malafosse</span>, <a href="https://www.jeanfeydy.com/">Jean Feydy</a> and <a href="https://www.linkedin.com/in/anne-sophie-jannot-a2286ba1/">Anne-Sophie Jannot</a></p>
+    <p><i>Preprint, awaiting review</i>, October 2026</p>
+    <div class="btns">
+      <button class="btn" aria-expanded="false" aria-controls="abs-renewal">Abstract</button>
+      <button class="btn" aria-expanded="false" aria-controls="bib-renewal">Bib</button>
+      <a class="btn" href="DOCS/RESEARCH/article_mie2027.pdf">PDF</a>
+    </div>
+    <div class="fold" id="abs-renewal"><div><p>Exposure in claims databases is usually reconstructed with a fixed grace period, which ignores how refill intervals differ between drugs, patients and treatment phases. We developed an interpretable hidden Markov model of refill intervals in which each patient has a clock that drifts and can jump, hidden states describe the regularity of renewal, and silence and discontinuation states describe interruptions. We applied it to glucocorticoid, tocilizumab and methotrexate dispensings of 71 808 patients with giant cell arteritis in the French National Health Data System. The three drugs were renewed on a 28-day rhythm that rarely drifted, tocilizumab intervals often doubled, and negative controls produced no false regularity, slope or jump. Persistence at 1 year was 62–70% with the model against 32–47% with the OMOP 30-day window, and the model was much closer to published clinical estimates.</p></div></div>
+    <div class="fold" id="bib-renewal"><div><pre>@misc{malafosse2026drug,
+  title  = {Drug Renewal Patterns for Treatment Trajectory Reconstruction in Claims Data:
+            A Mixed Hidden Markov Model Applied to Giant Cell Arteritis},
+  author = {Malafosse, Hugo and Feydy, Jean and Jannot, Anne-Sophie},
+  year   = {2026},
+  note   = {Preprint}
+}</pre></div></div>
+  </div>
+</article>
+</section>
+
+<section id="talks">
+<h2>Talks</h2>
+<p class="year">2026</p>
+<article class="pub" id="iscb-2026">
+  <span class="badge alt">ISCB 2026</span>
+  <div>
+    <h3>Balancing Care Trajectories for Target Trial Emulation on Claims Data</h3>
+    <p><span class="me">Hugo Malafosse</span></p>
+    <p><i>ISCB 2026 (joint ISCB–GMDS conference)</i>, Freiburg, Germany, September 2026</p>
+    <div class="btns"><a class="btn" href="DOCS/RESEARCH/ISCB_MALAFOSSE.pdf">Slides</a></div>
+  </div>
+</article>
+</section>
+</main>
+
+<footer><div class="container">© 2026 Hugo Malafosse. Hosted by GitHub Pages. Last updated December 2026.</div></footer>
+
+<button id="top" aria-label="Back to top"><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path fill="currentColor" d="M214.6 9.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 109.3 160 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-370.7 105.4 105.4c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></svg></button>
+<dialog id="search" aria-label="Search">
+  <input type="text" placeholder="Search the site" aria-label="Search the site">
+  <div id="results"></div>
+</dialog>
+</body>
+</html>

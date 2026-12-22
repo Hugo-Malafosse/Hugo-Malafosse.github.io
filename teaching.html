@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching | Hugo Malafosse</title>
+<meta name="description" content="Teaching of Hugo Malafosse, with the lab material of the Computational Statistics course (Master MVA).">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,300..700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+(() => {
+  let t; try { t = localStorage.getItem('theme'); } catch {}
+  document.documentElement.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+})();
+</script>
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <div class="container">
+    <a class="brand" href="./"><b>Hugo</b> Malafosse</a>
+    <nav class="tabs" id="tabs" aria-label="Pages">
+      <a href="./">About</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html">CV</a>
+      <a href="teaching.html" aria-current="page">Teaching</a>
+    </nav>
+    <div class="tools">
+      <button id="search-open" aria-label="Search"><kbd>Ctrl K</kbd><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M416 208c0 45.9-14.9 88.3-40 122.7L502.6 457.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L330.7 376C296.3 401.1 253.9 416 208 416 93.1 416 0 322.9 0 208S93.1 0 208 0 416 93.1 416 208zM208 352a144 144 0 1 0 0-288 144 144 0 1 0 0 288z"/></svg></button>
+      <button id="theme" aria-label="Switch between light and dark"><svg class="i moon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path fill="currentColor" d="M256 0C114.6 0 0 114.6 0 256S114.6 512 256 512c68.8 0 131.3-27.2 177.3-71.4 7.3-7 9.4-17.9 5.3-27.1s-13.7-14.9-23.8-14.1c-4.9 .4-9.8 .6-14.8 .6-101.6 0-184-82.4-184-184 0-72.1 41.5-134.6 102.1-164.8 9.1-4.5 14.3-14.3 13.1-24.4S322.6 8.5 312.7 6.3C294.4 2.2 275.4 0 256 0z"/></svg><svg class="i sun" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512"><path fill="currentColor" d="M288-32c8.4 0 16.3 4.4 20.6 11.7L364.1 72.3 468.9 46c8.2-2 16.9 .4 22.8 6.3S500 67 498 75.1l-26.3 104.7 92.7 55.5c7.2 4.3 11.7 12.2 11.7 20.6s-4.4 16.3-11.7 20.6L471.7 332.1 498 436.8c2 8.2-.4 16.9-6.3 22.8S477 468 468.9 466l-104.7-26.3-55.5 92.7c-4.3 7.2-12.2 11.7-20.6 11.7s-16.3-4.4-20.6-11.7L211.9 439.7 107.2 466c-8.2 2-16.8-.4-22.8-6.3S76 445 78 436.8l26.2-104.7-92.6-55.5C4.4 272.2 0 264.4 0 256s4.4-16.3 11.7-20.6L104.3 179.9 78 75.1c-2-8.2 .3-16.8 6.3-22.8S99 44 107.2 46l104.7 26.2 55.5-92.6 1.8-2.6c4.5-5.7 11.4-9.1 18.8-9.1zm0 144a144 144 0 1 0 0 288 144 144 0 1 0 0-288zm0 240a96 96 0 1 1 0-192 96 96 0 1 1 0 192z"/></svg></button>
+      <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="tabs"><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path fill="currentColor" d="M0 96C0 78.3 14.3 64 32 64l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 128C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32l384 0c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 288c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32L32 448c-17.7 0-32-14.3-32-32s14.3-32 32-32l384 0c17.7 0 32 14.3 32 32z"/></svg></button>
+    </div>
+  </div>
+  <div id="progress"></div>
+</header>
+
+<main class="container" id="main">
+<h1>Teaching</h1>
+<p class="sub">Current course material first, then other teaching.</p>
+
+<!-- ===== CompStat =====
+     Fichiers dans le dossier TD_COMPSTATS/ du repo.
+     Un lien avec la classe « pending » est grisé, et s'active tout seul dès que le PDF
+     du même nom est déposé dans TD_COMPSTATS/. Rien à changer dans cette page.
+     Ne jamais mettre en ligne : QuizN_teacher, td*_ref.py, td2_outils.py, Deroule_TD*, notebooks de démo. -->
+<section class="card" id="compstat">
+  <div class="course-head">
+    <div>
+      <h2>Computational Statistics</h2>
+      <p><a href="https://www.master-mva.com/">Master MVA</a>, ENS Paris-Saclay, 2026–2027. Lab sessions (TP), course by Stéphanie Allassonnière.</p>
+    </div>
+    <a class="btn" href="https://teams.microsoft.com/meet/3600271232796832?p=vzBpxczYy67ezT7XGN">Join the video call</a>
+  </div>
+  <div class="session row" id="tp-1" data-name="TP 1">
+      <div class="when">TP 1<span>6 Nov 2026</span></div>
+      <div>
+        <h3>Estimators, simulation, stochastic gradient descent</h3>
+        <div class="btns">
+          <a class="btn main" href="TD_COMPSTATS/TP-1.pdf">Subject</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz1_A.pdf">Quiz A</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz1_B.pdf">Quiz B</a>
+          <a class="btn" href="TD_COMPSTATS/Quiz1_solutions.pdf">Quiz solutions</a>
+          <a class="btn pending" href="TD_COMPSTATS/Notes_TP1.pdf">Correction notes</a>
+        </div>
+        <p class="res">
+          <a class="pending" href="TD_COMPSTATS/TP-1_recap.pdf">Recap of lectures 1–3</a>
+          <a class="pending" href="TD_COMPSTATS/TP-1_FAQ.pdf">FAQ</a>
+          <a href="https://archive.ics.uci.edu/dataset/45/heart+disease">Heart Disease data (UCI)</a>
+          <a href="https://arxiv.org/abs/1606.04838">Bottou, Curtis &amp; Nocedal (2018)</a>
+        </p>
+      </div>
+    </div>
+  <div class="session row" id="tp-2" data-name="TP 2">
+      <div class="when">TP 2<span>20 Nov 2026</span></div>
+      <div>
+        <h3>EM algorithm, importance sampling</h3>
+        <div class="btns">
+          <a class="btn main" href="TD_COMPSTATS/TP-2.pdf">Subject</a>
+          <a class="btn pending" href="TD_COMPSTATS/Quiz2_A.pdf">Quiz A</a>
+          <a class="btn pending" href="TD_COMPSTATS/Quiz2_B.pdf">Quiz B</a>
+          <a class="btn pending" href="TD_COMPSTATS/Quiz2_solutions.pdf">Quiz solutions</a>
+          <a class="btn pending" href="TD_COMPSTATS/Notes_TP2.pdf">Correction notes</a>
+        </div>
+        <p class="res">
+          <a class="pending" href="TD_COMPSTATS/TP-2_course_sheet.pdf">Course sheet</a>
+          <a href="TD_COMPSTATS/birth_death_tp2_2025.csv">Data: birth_death.csv</a>
+          <a href="https://population.un.org/wpp/">UN World Population Prospects</a>
+        </p>
+      </div>
+    </div>
+  <div class="session row" id="tp-3" data-name="TP 3">
+      <div class="when">TP 3<span>4 Dec 2026</span></div>
+      <div>
+        <h3>Metropolis–Hastings and Gibbs samplers, SAEM</h3>
+        <div class="btns">
+          <a class="btn main" href="TD_COMPSTATS/TP-3.pdf">Subject</a>
+          <a class="btn pending" href="TD_COMPSTATS/Quiz3_A.pdf">Quiz A</a>
+          <a class="btn pending" href="TD_COMPSTATS/Quiz3_B.pdf">Quiz B</a>
+          <a class="btn pending" href="TD_COMPSTATS/Quiz3_solutions.pdf">Quiz solutions</a>
+          <a class="btn pending" href="TD_COMPSTATS/Notes_TP3.pdf">Correction notes</a>
+        </div>
+        <p class="res">
+          <a href="https://proceedings.neurips.cc/paper/2015/hash/186a157b2992e7daed3677ce8e9fe40f-Abstract.html">Schiratti et al. (NeurIPS 2015)</a>
+        </p>
+      </div>
+    </div>
+  <p class="note">Each 15-minute quiz covers one TP and takes place at the start of the next session. Notebooks are sent to compstatsmva [at] gmail.com. Greyed items are not posted yet.</p>
+</section>
+
+<section class="card" id="other">
+    <h2>Other teaching</h2>
+    <div class="row">
+      <div class="when">2025 – 2026<span>Paris, France</span></div>
+      <div>
+        <h3>Biostatistics for medical students</h3>
+        <p class="org">BioSTM unit, Université Paris Cité</p>
+        <ul><li>2nd, 3rd and 4th year of medical school.</li><li>Tutorials (TD), lab sessions (TP) and supervision of statistics research projects.</li></ul>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">since 2025<span>France</span></div>
+      <div>
+        <h3>Oral examinations (colles) in mathematics</h3>
+        <p class="org">Classes préparatoires MPSI, PCSI, MP and ECG</p>
+      </div>
+    </div>
+    <div class="row">
+      <div class="when">Dec 2024 – Jul 2025<span>Antibes, France</span></div>
+      <div>
+        <h3>Mathematics teacher</h3>
+        <p class="org">Secondary school (Lycée J. Audiberti), full-time</p>
+      </div>
+    </div>
+</section>
+</main>
+
+<footer><div class="container">© 2026 Hugo Malafosse. Hosted by GitHub Pages. Last updated December 2026.</div></footer>
+
+<button id="top" aria-label="Back to top"><svg class="i" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path fill="currentColor" d="M214.6 9.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 109.3 160 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-370.7 105.4 105.4c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></svg></button>
+<dialog id="search" aria-label="Search">
+  <input type="text" placeholder="Search the site" aria-label="Search the site">
+  <div id="results"></div>
+</dialog>
+</body>
+</html>
